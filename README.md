@@ -4,6 +4,8 @@ A SAS analysis of a randomized clinical trial comparing a blood-pressure medicat
 
 ## Overview
 
+![Distribution of blood pressure change by treatment group](results_summary.png)
+
 The project analyzes a two-arm randomized trial of 200 patients, half assigned to Drug A and half to placebo, with systolic blood pressure measured at baseline and again at 12 weeks. The analysis answers three questions:
 
 - Does Drug A lower blood pressure more than placebo?
